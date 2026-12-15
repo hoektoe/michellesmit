@@ -28,23 +28,23 @@
   "dependencies": {
     "@tailwindplus/elements": "1.0.22",
     "clsx": "2.1.1",
-    "next": "16.4.6",
-    "posthog-js": "1.458.0",
+    "next": "16.5.2",
+    "posthog-js": "1.462.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "resend": "6.12.4",
-    "tailwindcss": "4.3.0"
+    "resend": "6.45.0",
+    "tailwindcss": "4.3.5"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "4.3.0",
-    "@types/node": "24.13.3",
-    "@types/react": "19.3.0",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "eslint": "9.39.4",
-    "eslint-config-next": "16.4.6",
-    "prettier": "3.8.3",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.2",
+    "prettier": "3.10.3",
     "prettier-plugin-organize-imports": "4.3.0",
-    "prettier-plugin-tailwindcss": "0.8.0",
+    "prettier-plugin-tailwindcss": "0.8.1",
     "typescript": "5.9.3"
   }
 }
