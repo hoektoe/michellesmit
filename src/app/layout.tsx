@@ -14,6 +14,7 @@ import {
   NavbarLogo,
   NavbarWithLinksActionsAndCenteredLogo,
 } from '@/components/sections/navbar-with-links-actions-and-centered-logo'
+import { SecurityNotice } from '@/components/sections/security-notice'
 import type { Metadata } from 'next'
 import './globals.css'
 import { PostHogProvider } from './providers'
@@ -210,6 +211,8 @@ export default function RootLayout({
               </>
             }
           />
+
+          <SecurityNotice />
 
           <Main>{children}</Main>
 
