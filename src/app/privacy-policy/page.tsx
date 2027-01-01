@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 
+import { ContactForm } from '@/components/elements/contact-form'
 import { DocumentCentered } from '@/components/sections/document-centered'
 
 export const metadata: Metadata = {
@@ -12,13 +13,17 @@ export const metadata: Metadata = {
   robots: {
     index: false,
     follow: true,
+    googleBot: {
+      index: false,
+      follow: true,
+    },
   },
 }
 
 export default function Page() {
   return (
     <>
-      <DocumentCentered id="document" headline="Privacy Policy" subheadline={<p>Last updated on January 23, 2026.</p>}>
+      <DocumentCentered id="document" headline="Privacy Policy" subheadline={<p>Last updated on December 28, 2026.</p>}>
         <p>
           Michelle Smit Therapy ("<strong>Practice</strong>," "<strong>we</strong>," "<strong>us</strong>," or "
           <strong>our</strong>") respects your privacy and is committed to protecting your personal information. This
@@ -85,10 +90,13 @@ export default function Page() {
         <p>
           <strong>Michelle Smit Therapy</strong>
           <br />
-          Email: <Link href="mailto:therapy@michellesmit.com">therapy@michellesmit.com</Link>
+          Email: <Link href="mailto:popia@michellesmit.com">popia@michellesmit.com</Link>
           <br />
           Address: Bloemendal Clinic, Paarl, Western Cape, 7670
         </p>
+
+        <h2>Send a Message</h2>
+        <ContactForm />
       </DocumentCentered>
     </>
   )

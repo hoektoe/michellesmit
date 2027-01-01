@@ -19,6 +19,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       { source: '/therapy-services', destination: '/services', permanent: true },
+      { source: '/en', destination: '/', permanent: true },
     ]
   },
 }

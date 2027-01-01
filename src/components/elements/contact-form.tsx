@@ -124,14 +124,19 @@ export function ContactForm() {
         <p className="text-sm text-red-600">{errorMessage}</p>
       )}
 
-      <Button
-        type="submit"
-        size="lg"
-        className="mt-2 self-start"
-        disabled={formState === 'submitting'}
-      >
-        {formState === 'submitting' ? 'Sending...' : 'Send Message'}
-      </Button>
+      <div className="mt-2 flex flex-wrap items-center gap-x-6 gap-y-4">
+        <Button type="submit" size="lg" disabled={formState === 'submitting'}>
+          {formState === 'submitting' ? 'Sending...' : 'Send Message'}
+        </Button>
+        <a
+          href="/paia-popia-manual.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sm font-medium text-mist-600 underline underline-offset-4 hover:text-mist-950"
+        >
+          PAIA and POPIA Manual (PDF)
+        </a>
+      </div>
     </form>
   )
 }

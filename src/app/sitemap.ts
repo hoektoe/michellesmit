@@ -5,7 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     {
-      url: baseUrl,
+      url: `${baseUrl}/`,
       changeFrequency: 'monthly',
       priority: 1,
     },
@@ -58,11 +58,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${baseUrl}/rates-and-insurance`,
       changeFrequency: 'monthly',
       priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/privacy-policy`,
-      changeFrequency: 'yearly',
-      priority: 0.3,
     },
   ]
 }
