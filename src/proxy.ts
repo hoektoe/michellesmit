@@ -24,7 +24,7 @@ function representationFor(accept: string | null): Representation {
 
   const markdown = qualityFor(accept, 'text/markdown')
   const html = qualityFor(accept, 'text/html')
-  const wildcard = qualityFor(accept, '*/*')
+  const wildcard = qualityFor(accept, 'text/*') ?? qualityFor(accept, '*/*')
 
   if (!markdown && !html && !wildcard) return 'not-acceptable'
 
