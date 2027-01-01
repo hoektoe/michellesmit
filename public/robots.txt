@@ -1,4 +1,4 @@
-# robots.txt for michellesmit.com
+# robots.txt for www.michellesmit.com
 User-agent: *
 Allow: /
 
